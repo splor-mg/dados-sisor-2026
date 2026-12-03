@@ -1174,7 +1174,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:f988f10a002c8c55888fcaef65a1bc52aa8daf37009d96a68a1f26e05b8604c9",
+      "hash": "sha256:debebd42aa281d88a1abb28e17485bdf09275976888d6d39ade99ed2614309d9",
       "bytes": 180574,
       "fields": 10,
       "rows": 572,
@@ -1243,7 +1243,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:c67f6938af8902e0809f6c9f834f8ad6a28106d18abda675a230bc0d97e73db4",
+      "hash": "sha256:8c3da3629075e9410848939b58ce179380d995a27338bbe639f9b1097d4f90ac",
       "bytes": 14984,
       "fields": 5,
       "rows": 330,
@@ -1351,7 +1351,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:c63e60742e142a5893347246945d1016172a74d1ee328c0e3c7c101d6b5a8631",
+      "hash": "sha256:6f85e9bb3827b38c897d51dabb001c86123f29f1311f1a496f3be918231487c2",
       "bytes": 43862,
       "fields": 15,
       "rows": 506,
@@ -1579,5 +1579,5 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-12-02T07:18:10"
+  "updated_at": "2026-12-03T12:04:09"
 }
