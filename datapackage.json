@@ -271,7 +271,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:b3a2a7a208f594183d3bf25b497141e3bf77463de767841d4283ceaf8ecd1908",
+      "hash": "sha256:fc1f1ce9798be421ff7a6e0aa44495343e1fabccd1dcfb8c9beb421f8d5c7c1e",
       "bytes": 14884,
       "fields": 21,
       "rows": 47,
@@ -946,7 +946,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:d7bfea5bcf11b7e46796f62816e653070f9a48b5f817f7166e648d37f36de2bc",
+      "hash": "sha256:bf9a57a6f73dcdd7e457fb43481f96e35217a5c09fa18c59b6f5048da270a602",
       "bytes": 519062,
       "fields": 24,
       "rows": 1139,
@@ -1174,7 +1174,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:dc433ebb466171b63294fc4106104e572659ff11a01e375613d25cc29d4bfbf5",
+      "hash": "sha256:4abb6170945e6bc60f78636f37c1033b6ee2cba812584a2b5bdd294cd0d8b2dd",
       "bytes": 182126,
       "fields": 10,
       "rows": 576,
@@ -1579,5 +1579,5 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-12-08T21:35:38"
+  "updated_at": "2026-12-10T00:22:48"
 }
