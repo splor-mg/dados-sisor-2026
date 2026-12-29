@@ -271,7 +271,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:fc1f1ce9798be421ff7a6e0aa44495343e1fabccd1dcfb8c9beb421f8d5c7c1e",
+      "hash": "sha256:1f8b02ffc18fbba6e0d4ebced075f6399d6398f79821425dc9e016236c1ecbe7",
       "bytes": 14884,
       "fields": 21,
       "rows": 47,
@@ -395,7 +395,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:49ffc2c1d3bbc380b84293903a899de51c924542b1ae0ef16a4b87f79c5861e2",
+      "hash": "sha256:907e912173fdcfcd4fec6773c9dd60373dd452b4736d0f3505f9eed8af90fd7f",
       "bytes": 14752,
       "fields": 21,
       "rows": 47,
@@ -1174,10 +1174,10 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:425149ac16dc157516a65c4ca534ea1237bd0ca9376eeaa7b5781d92914f8200",
-      "bytes": 187327,
+      "hash": "sha256:a3fabf5f91ff249c5e79c1228021594d6aa56f68528a6e669e32113edb233bb3",
+      "bytes": 187752,
       "fields": 10,
-      "rows": 595,
+      "rows": 596,
       "schema": {
         "fields": [
           {
@@ -1579,5 +1579,5 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-12-28T20:23:55"
+  "updated_at": "2026-12-29T17:35:27"
 }
