@@ -271,7 +271,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:1f8b02ffc18fbba6e0d4ebced075f6399d6398f79821425dc9e016236c1ecbe7",
+      "hash": "sha256:fc1f1ce9798be421ff7a6e0aa44495343e1fabccd1dcfb8c9beb421f8d5c7c1e",
       "bytes": 14884,
       "fields": 21,
       "rows": 47,
@@ -1174,10 +1174,10 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:a3fabf5f91ff249c5e79c1228021594d6aa56f68528a6e669e32113edb233bb3",
-      "bytes": 187752,
+      "hash": "sha256:46492c76400bcc8cba44a681c9809720ec53ea2b739141c3b1dab143e9916809",
+      "bytes": 188077,
       "fields": 10,
-      "rows": 596,
+      "rows": 597,
       "schema": {
         "fields": [
           {
@@ -1579,5 +1579,5 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-12-29T17:35:27"
+  "updated_at": "2026-12-30T17:20:18"
 }
